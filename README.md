@@ -14,6 +14,17 @@ and style each one on its own. It runs on GNOME Shell 45 to 50.
 
 For a detailed walkthrough of all widgets, customization options, and desktop interactions, see the [User Guide](github/user-guide/README.md). -->
 
+> [!IMPORTANT]
+> **Looking for a Maintainer**
+>
+> This project started as a personal project, but after noticing some interest from others, I decided to publish it on GitHub so anyone could use it.
+>
+> To be transparent, development has been heavily LLM-assisted. I initially considered submitting it to [GNOME Extensions](https://extensions.gnome.org/), but given the growing burden that poorly maintained, LLM-generated projects can place on its maintainers, I've decided against it.
+>
+> I'm currently focusing on other projects and personal commitments, so active development is on hold.
+>
+> If anyone is interested in taking over maintenance or contributing as a co-maintainer, I'd be happy to hand it over. Feel free to open an issue or reach out!
+
 ## Features
 
 Widgets sit on a 60-column grid, snap to the cell you drop them on, and resize from the
